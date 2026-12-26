@@ -1,0 +1,5 @@
+/minigit
+*.o
+*.test
+.minigit/
+.DS_Store
